@@ -1,280 +1,268 @@
 # 淘宝内核组001号员工，20年经验"小菜鸟"：我用AI写代码，但不担心"手艺"退化
-# Taobao Kernel Team Employee #001, 20-Year "Little Beginner": I Write Code with AI, But Don't Worry About "Skills" Degradation
 
 > 采访 | 梦依丹
-> Interviewer: Meng Yidan
 > 嘉宾 | 李勇
-> Guest: Li Yong
 > 刊 | 张红月
-> Editor: Zhang Hongyue
 > 出品 | CSDN（ID：CSDNnews）
-> Produced by: CSDN (ID: CSDNnews)
 
 ---
 
-"系统软件领域博大精深，和高手相比我还是小菜鸟。不过菜也不妨碍我喜欢，不妨碍我开心。"
-"The system software field is profound and extensive. Compared to experts, I'm still a little beginner. But being a beginner doesn't prevent me from liking it or enjoying it."
+"系统软件领域博大精深，和高手相比我还是小菜鸟。不过菜也不妨碍我喜欢，不妨碍我开心。
+_The system software field is profound and extensive. Compared to experts, I'm still a little beginner. But being a beginner doesn't prevent me from liking it or enjoying it._"
 
-"好奇心和热爱，是我一直以来持续终身学习和做选择的原动力。"
-"Curiosity and passion have been my driving force for lifelong learning and decision-making."
+"好奇心和热爱，是我一直以来持续终身学习和做选择的原动力。
+_Curiosity and passion have been my driving force for lifelong learning and decision-making._"
 
 这不仅是资深 Linux 内核开发者李勇的自我剖白，也是他二十余年技术人生的最佳注脚。
-This is not only the self-reflection of senior Linux kernel developer Li Yong, but also the best annotation of his more than 20-year technical life journey.
+_This is not only the self-reflection of senior Linux kernel developer Li Yong, but also the best annotation of his more than 20-year technical life journey._
 
-他曾与 Linus Torvalds 同台论道，是淘宝内核组的"001号员工"，亲手开启了中国互联网公司自研内核的时代。他参与过 OCFS2、Bcache 等多个重量级项目，是圈内公认的大佬。
-He once shared the stage with Linus Torvalds for discussions, is the "Employee #001" of the Taobao Kernel Team, and personally initiated the era of domestically developed kernels for Chinese internet companies. He has participated in multiple heavyweight projects such as OCFS2 and Bcache, and is recognized as a prominent figure in the community.
+他曾与 Linus Torvalds 同台论道，是淘宝内核组的"001号员工"，亲手开启了中国互联网公司自研内核的时代。
+_He once shared the stage with Linus Torvalds for discussions, is the "Employee #001" of the Taobao Kernel Team, and personally initiated the era of domestically developed kernels for Chinese internet companies._他参与过 OCFS2、Bcache 等多个重量级项目，是圈内公认的大佬。
 
 ![李勇与Linus Torvalds同台](resources/2.jpeg)
 
 左二：Linus Torvalds 右一：李勇
-Second from left: Linus Torvalds; First from right: Li Yong
+_Second from left: Linus Torvalds; First from right: Li Yong_
 
-无论是曾经在管理岗上的毅然转身，重回一线，还是以创业者姿态加入飞牛 OS 团队。驱动他做出这些选择的，不是外界眼中的"成功"，而是一种近乎固执的初心："让程序运行得更好"。
-Whether it was his decisive turn from management back to the front lines, or joining the Feiniu OS team as an entrepreneur. What drove these choices was not the "success" in others' eyes, but an almost stubborn original intention: "Make programs run better."
+无论是曾经在管理岗上的毅然转身，重回一线，还是以创业者姿态加入飞牛 OS 团队。
+_Whether it was his decisive turn from management back to the front lines, or joining the Feiniu OS team as an entrepreneur._驱动他做出这些选择的，不是外界眼中的"成功"，而是一种近乎固执的初心："让程序运行得更好"。
 
 面对今日席卷全球的 AI 浪潮，他并非远观者，而是早已将 Cursor 等大模型工具融入日常，坦然拥抱可能颠覆"手艺"本身的新技术。
-Facing today's AI wave sweeping the globe, he is not a distant observer. He has already integrated large model tools like Cursor into his daily work, calmly embracing new technologies that might overturn "craftsmanship" itself.
+_Facing today's AI wave sweeping the globe, he is not a distant observer. He has already integrated large model tools like Cursor into his daily work, calmly embracing new technologies that might overturn "craftsmanship" itself._
 
 然而，当我们联系上他时，他却让我们称呼他为"小菜鸟"。
-However, when we contacted him, he asked us to call him "little beginner."
+_However, when we contacted him, he asked us to call him "little beginner."_
 
 这个充满极致反差的称呼背后，是一个怎样的技术人生？
-Behind this title full of extreme contrast, what kind of technical life story is there?
+_Behind this title full of extreme contrast, what kind of technical life story is there?_
 
 在 AI 时代，他又是如何看待自己的手艺，是会被颠覆还是得以解放。
-In the AI era, how does he view his own craftsmanship? Will it be overturned or liberated?
+_In the AI era, how does he view his own craftsmanship? Will it be overturned or liberated._
 
 ![李勇](resources/3.jpeg)
 
 李勇，Linux 内核 Maintainer、飞牛 NAS 内核架构师
-Li Yong, Linux Kernel Maintainer, Feiniu NAS Kernel Architect
+_Li Yong, Linux Kernel Maintainer, Feiniu NAS Kernel Architect_
 
-约到李勇老师的专访，并非易事。我们的邀约，跨越了刚刚落幕的 2025 全球 C++ 及系统软件技术大会。就在他 12 月 13 日站上大会讲台的前一天，他的身影还在日本东京，参加汇集了全球顶尖核心开发者的 Linux Plumbers Conf 的 Kernel Summit 分会。本次采访对话最终在这两场技术盛会之后得以实现。
-Scheduling an interview with Mr. Li Yong was not easy. Our invitation spanned the recently concluded 2025 Global C++ and System Software Technology Conference. Just the day before he took the stage on December 13th, he was in Tokyo, Japan, attending the Linux Plumbers Conf Kernel Summit, which gathered top core developers worldwide. This interview was finally realized after these two technical conferences.
+约到李勇老师的专访，并非易事。
+_Scheduling an interview with Mr. Li Yong was not easy._我们的邀约，跨越了刚刚落幕的 2025 全球 C++ 及系统软件技术大会。就在他 12 月 13 日站上大会讲台的前一天，他的身影还在日本东京，参加汇集了全球顶尖核心开发者的 Linux Plumbers Conf 的 Kernel Summit 分会。本次采访对话最终在这两场技术盛会之后得以实现。
 
 在这场来之不易的深度对话中，他与我们分享那段从 0 到 1 组建淘宝内核组的拓荒往事，袒露数次在职业巅峰期"逆行"回归一线的初心，并为所有热爱技术的年轻开发者，带来一份来自"20 年经验小菜鸟"的真诚建议。
-In this hard-won in-depth conversation, he shared the pioneering story of building the Taobao Kernel Team from scratch, revealed his original intention of "going against the trend" multiple times to return to the front lines at career peaks, and offered sincere advice from a "20-year experienced little beginner" to all young developers who love technology.
+_In this hard-won in-depth conversation, he shared the pioneering story of building the Taobao Kernel Team from scratch, revealed his original intention of "going against the trend" multiple times to return to the front lines at career peaks, and offered sincere advice from a "20-year experienced little beginner" to all young developers who love technology._
 
 以下，是 CSDN 与李勇的完整对话。
-Below is the complete dialogue between CSDN and Li Yong.
+_Below is the complete dialogue between CSDN and Li Yong._
 
 ---
 
 ## "菜，但开心"：一个"小菜鸟"的内核哲学
-## "Beginner, but Happy": A "Little Beginner"'s Kernel Philosophy
 
-CSDN：宋宝华老师在介绍您的时候，说您是那种"跟 Linus 同台过的大佬"，在社区与 Linux 内核圈子里都非常有分量。可是跟您建联后，您居然让我们叫您"小菜鸟"。说实话，这是我第一次见到一个让大家称自己为"菜鸟"的专家。所以我特别想问——这个"小菜鸟"的外号，是怎么来的？
-CSDN: When Mr. Song Baohua introduced you, he said you are that kind of "big shot who has shared the stage with Linus," and you have great weight in the community and Linux kernel circle. But after connecting with you, you actually asked us to call you "little beginner." To be honest, this is the first time I've met an expert who asks everyone to call themselves a "beginner." So I'm especially curious - where did this nickname "little beginner" come from?
+CSDN：宋宝华老师在介绍您的时候，说您是那种"跟 Linus 同台过的大佬"，在社区与 Linux 内核圈子里都非常有分量。
+_CSDN: When Mr. Song Baohua introduced you, he said you are that kind of "big shot who has shared the stage with Linus," and you have great weight in the community and Linux kernel circle._可是跟您建联后，您居然让我们叫您"小菜鸟"。说实话，这是我第一次见到一个让大家称自己为"菜鸟"的专家。所以我特别想问——这个"小菜鸟"的外号，是怎么来的？
 
-李勇：系统软件领域博大精深，Linux 也只是其中代表性的软件项目之一，我更是众多 Linux 内核开发者中普通的一位。我对自己的内核开发技术评价是"合格"，和高手相比还是小菜鸟。不过菜也不妨碍我喜欢，不妨碍我开心。
-Li Yong: The system software field is profound and extensive. Linux is just one representative software project among them, and I'm just an ordinary among many Linux kernel developers. My self-evaluation of my kernel development skills is "qualified" - compared to experts, I'm still a little beginner. But being a beginner doesn't prevent me from liking it or enjoying it.
+李勇：系统软件领域博大精深，Linux 也只是其中代表性的软件项目之一，我更是众多 Linux 内核开发者中普通的一位。
+_Li Yong: The system software field is profound and extensive. Linux is just one representative software project among them, and I'm just an ordinary among many Linux kernel developers._我对自己的内核开发技术评价是"合格"，和高手相比还是小菜鸟。不过菜也不妨碍我喜欢，不妨碍我开心。
 
 对开源软件的世界永远保持谦虚，保持好奇，保持开放，这个称呼也算是实事求是。
-Always stay humble, curious, and open to the world of open source software. This title is also a matter of fact.
+_Always stay humble, curious, and open to the world of open source software. This title is also a matter of fact._
 
-CSDN：听说您大学主修经济学，却在图书馆因为一本很薄的 Linux 书籍，开启了完全不同的人生道路。我们特别好奇，那是一本什么样的书？当时书中究竟是什么内容深深吸引了您，让您决心走上这条在当时看来非常崎岖的道路？
-CSDN: I heard you majored in economics in university, but started a completely different life path because of a thin Linux book in the library. We're especially curious - what kind of book was it? What content in the book deeply attracted you at that time, making you determined to take this path that seemed very rugged back then?
+CSDN：听说您大学主修经济学，却在图书馆因为一本很薄的 Linux 书籍，开启了完全不同的人生道路。
+_CSDN: I heard you majored in economics in university, but started a completely different life path because of a thin Linux book in the library._我们特别好奇，那是一本什么样的书？当时书中究竟是什么内容深深吸引了您，让您决心走上这条在当时看来非常崎岖的道路？
 
-李勇：我本科在北京邮电大学就读的是管理与人文学院的管理工程专业，这个专业很奇特，开设了很多有趣又实用的课程，譬如宏微观经济学、财务成本管理、会计、审计、管理学、运筹学、排队论、动态规划、程序设计语言等等。其中我印象最深的是排队论，是要根据服务性能和等待队列的容量，来评估整个系统的服务能力。
-Li Yong: I studied management engineering in the School of Management and Humanities at Beijing University of Posts and Telecommunications for my undergraduate degree. This major is quite special, offering many interesting and practical courses such as micro and macro economics, financial cost management, accounting, auditing, management, operations research, queuing theory, dynamic programming, programming languages, etc. The one that impressed me most was queuing theory, which is about evaluating the service capability of the entire system based on service performance and waiting queue capacity.
+李勇：我本科在北京邮电大学就读的是管理与人文学院的管理工程专业，这个专业很奇特，开设了很多有趣又实用的课程，譬如宏微观经济学、财务成本管理、会计、审计、管理学、运筹学、排队论、动态规划、程序设计语言等等。
+_Li Yong: I studied management engineering in the School of Management and Humanities at Beijing University of Posts and Telecommunications for my undergraduate degree. This major is quite special, offering many interesting and practical courses such as micro and macro economics, financial cost management, accounting, auditing, management, operations research, queuing theory, dynamic programming, programming languages, etc._其中我印象最深的是排队论，是要根据服务性能和等待队列的容量，来评估整个系统的服务能力。
 
-这门课的思想我到现在设计存储系统时还在发挥作用。应该说遇到的就是当下最好的，当年 在图书馆看到的那本书我完全记不得书名和作者了，就是众多介绍 Linux 系统和开源软件的书籍之一，但它是我自己遇到的第一本书。
-The ideas from this course are still playing a role when I design storage systems today. I should say what I encountered was the best at the time. I completely can't remember the title or author of the book I saw in the library back then - it was just one of many books introducing Linux systems and open source software, but it was the first book I encountered myself.
+这门课的思想我到现在设计存储系统时还在发挥作用。
+_The ideas from this course are still playing a role when I design storage systems today._应该说遇到的就是当下最好的，当年在图书馆看到的那本书我完全记不得书名和作者了，就是众多介绍 Linux 系统和开源软件的书籍之一，但它是我自己遇到的第一本书。
 
-事情就这样发生了，我看到了这本书，收到了感动和影响，改变了自己随后二十多年的人生轨迹，收获了太多的开心，然而我却不知道如何感谢那本书的作者。当时在那本书里，我同时也了解了另外一个教学用的操作系统项目 Minix，所以我学习和了解 Linux 内核是从读《操作系统设计与实现》和学习 Minix 的源代码开始的。而之后的经历，主要的记忆都是学习新知识、遇到新朋友的开心，这二十多年过来不轻松，但谈不上崎岖，应该就是平常的生活状态，幸运的是没有浪费太多自己的生命。
-That's how it happened. I saw this book, received inspiration and influence, changed my life trajectory for the following twenty-plus years, gained too much happiness, yet I don't know how to thank the author of that book. In that book, I also learned about another teaching operating system project Minix, so I started learning and understanding the Linux kernel by reading "Operating System Design and Implementation" and studying Minix's source code. For the experiences after that, the main memories are all about the joy of learning new knowledge and meeting new friends. These twenty-plus years weren't easy, but it wouldn't be fair to call them rugged - it should be an ordinary life state. Fortunately, I haven't wasted too much of my own life.
+事情就这样发生了，我看到了这本书，收到了感动和影响，改变了自己随后二十多年的人生轨迹，收获了太多的开心，然而我却不知道如何感谢那本书的作者。
+_That's how it happened. I saw this book, received inspiration and influence, changed my life trajectory for the following twenty-plus years, gained too much happiness, yet I don't know how to thank the author of that book._当时在那本书里，我同时也了解了另外一个教学用的操作系统项目 Minix，所以我学习和了解 Linux 内核是从读《操作系统设计与实现》和学习 Minix 的源代码开始的。而之后的经历，主要的记忆都是学习新知识、遇到新朋友的开心，这二十多年过来不轻松，但谈不上崎岖，应该就是平常的生活状态，幸运的是没有浪费太多自己的生命。
 
-CSDN：您将内核开发形容为"一份养家糊口的手艺"，强调"稳定和灵活"。这种非常务实、接地气的职业观，与外界对顶尖技术专家的想象很不一样。这种心态是如何形成的？它在您长达 20 多年的职业生涯中，为您带来了哪些帮助？
-CSDN: You described kernel development as "a craft for making a living," emphasizing "stability and flexibility." This very pragmatic, down-to-earth career outlook is very different from the imagination of top technical experts. How did this mindset form? What benefits has it brought you in your more than 20-year career?
+CSDN：您将内核开发形容为"一份养家糊口的手艺"，强调"稳定和灵活"。
+_CSDN: You described kernel development as "a craft for making a living," emphasizing "stability and flexibility."_这种非常务实、接地气的职业观，与外界对顶尖技术专家的想象很不一样。这种心态是如何形成的？它在您长达 20 多年的职业生涯中，为您带来了哪些帮助？
 
-李勇：我算优秀的 Linux 内核开发者，不算顶尖技术专家。从事 Linux 内核开发是能给我带来开心的事情，而同时能让我有收入支持自己的生活，这已经非常幸运了。
-Li Yong: I would consider myself a good Linux kernel developer, not a top technical expert. Being able to engage in Linux kernel development brings me joy, and at the same time allows me to have income to support my life - that's already very fortunate.
+李勇：我算优秀的 Linux 内核开发者，不算顶尖技术专家。
+_Li Yong: I would consider myself a good Linux kernel developer, not a top technical expert._从事 Linux 内核开发是能给我带来开心的事情，而同时能让我有收入支持自己的生活，这已经非常幸运了。
 
-人生有得有失，享受 Linux 内核开发的乐趣，肯定就得放弃其他的一些经历和收获，如果什么都想想，什么都能得到，那不是真实的生活。对得失的选择，无所谓对错，就是自己对人生之路的一个决定，然后享受应得的快乐，承受该担当的付出。
-In life, you win some and lose some. Enjoying the乐趣 of Linux kernel development certainly means having to give up other experiences and gains. If you think about everything and can get everything, that's not real life. The choice of gains and losses has no right or wrong - it's just a decision about your own life path, then enjoy the happiness you deserve and bear the付出 you should.
+人生有得有失，享受 Linux 内核开发的乐趣，肯定就得放弃其他的一些经历和收获，如果什么都想想，什么都能得到，那不是真实的生活。
+_In life, you win some and lose some. Enjoying the乐趣 of Linux kernel development certainly means having to give up other experiences and gains. If you think about everything and can get everything, that's not real life._对得失的选择，无所谓对错，就是自己对人生之路的一个决定，然后享受应得的快乐，承受该担当的付出。
 
-我的成长过程中，有太多的前辈和行业巨擘指导和帮助过我，他们绝大多数都非常的谦和低调。因为我没有得到他们的允许，就不在这里提到这些闪亮的名字了。
-In my growth process, there have been too many predecessors and industry giants who have guided and helped me, and the vast majority of them are very humble and low-key. Since I haven't gotten their permission, I won't mention these shining names here.
+我的成长过程中，有太多的前辈和行业巨擘指导和帮助过我，他们绝大多数都非常的谦和低调。
+_In my growth process, there have been too many predecessors and industry giants who have guided and helped me, and the vast majority of them are very humble and low-key._因为我没有得到他们的允许，就不在这里提到这些闪亮的名字了。
 
-但我在北邮读书期间遇到的沈树雍教授（已过世），我还是想要怀念一下他。我在大学三年级时，就知道了在学校里大名鼎鼎的沈树雍教授，他在计算中心开设了多门当时前沿的计算机讲座和课程。当时他在招募学生开设一个面向全校同学的新技术系列讲座，于是我就申请开设一个 Linux 操作系统实用和配置的系列讲座。
-But I still want to commemorate Professor Shen Shuyong (deceased) whom I met during my time at Beijing University of Posts and Telecommunications. When I was a junior, I knew Professor Shen Shuyong, who was famous throughout the school. He offered many cutting-edge computer lectures and courses at the Computing Center. At that time, he was recruiting students to start a new technology lecture series for all school students, so I applied to start a series of lectures on Linux operating system practical usage and configuration.
+但我在北邮读书期间遇到的沈树雍教授（已过世），我还是想要怀念一下他。
+_But I still want to commemorate Professor Shen Shuyong (deceased) whom I met during my time at Beijing University of Posts and Telecommunications._我在大学三年级时，就知道了在学校里大名鼎鼎的沈树雍教授，他在计算中心开设了多门当时前沿的计算机讲座和课程。当时他在招募学生开设一个面向全校同学的新技术系列讲座，于是我就申请开设一个 Linux 操作系统实用和配置的系列讲座。
 
-面试时，我到计算中心向（被我当作是）看门老大爷请教，在哪里可以找到沈树雍教授。结果他告诉我，他就是沈树雍，问我找他有什么事情。看着眼前这位身着褪色带补丁中山装，头戴水洗褶皱粗布帽，表情严肃认真但不冷漠的老爷子，北邮当时好几位知名教授都是他的学生，我深深的被触动，认为做科研的人就应该是沈教授这种务实的派头。后来我通过了沈教授的面试，他给了我计算中心二层 CAI（计算机辅助教学）教室整间实验室的计算机，来配置成 Linux 的网络环境，供大家在学习中上机实习。然后我用了一个学期的时间，编写教材，安装系统，配置网络，在实战中学习和提升自己对 Linux 系统的理解。
-During the interview, I went to the Computing Center to ask what I thought was the gatekeeper old man where I could find Professor Shen Shuyong. As it turned out, he told me he was Shen Shuyong, and asked me what I wanted to see him for. Looking at this old man in front of me wearing a faded and patched Zhongshan suit, wearing a washed and wrinkled coarse cloth hat, with a serious and earnest but not cold expression - several well-known professors at Beijing University of Posts and Telecommunications were his students at the time. I was deeply moved, thinking that people doing research should be like Professor Shen - this pragmatic style. Later I passed Professor Shen's interview, and he gave me the entire lab of computers on the second floor of the Computing Center's CAI (Computer-Aided Teaching) classroom to configure into a Linux network environment for everyone to use for hands-on practice during learning. Then I spent a semester writing textbooks, installing systems, configuring networks, and learning and improving my understanding of Linux systems through practical combat.
+面试时，我到计算中心向（被我当作是）看门老大爷请教，在哪里可以找到沈树雍教授。
+_During the interview, I went to the Computing Center to ask what I thought was the gatekeeper old man where I could find Professor Shen Shuyong._结果他告诉我，他就是沈树雍，问我找他有什么事情。看着眼前这位身着褪色带补丁中山装，头戴水洗褶皱粗布帽，表情严肃认真但不冷漠的老爷子，北邮当时好几位知名教授都是他的学生，我深深的被触动，认为做科研的人就应该是沈教授这种务实的派头。后来我通过了沈教授的面试，他给了我计算中心二层 CAI（计算机辅助教学）教室整间实验室的计算机，来配置成 Linux 的网络环境，供大家在学习中上机实习。然后我用了一个学期的时间，编写教材，安装系统，配置网络，在实战中学习和提升自己对 Linux 系统的理解。
 
-一年后系列讲座结束时，沈教授得知我准备本科毕业直接工作，还给我写了一封推荐信。这封极具分量的推荐信，为我后来毕业季找工作也起到了非常重要的作用。
-A year later, when the lecture series ended, Professor Shen learned that I was planning to work directly after undergraduate graduation and wrote me a recommendation letter. This highly impactful recommendation letter also played a very important role in my job hunting during graduation.
+一年后系列讲座结束时，沈教授得知我准备本科毕业直接工作，还给我写了一封推荐信。
+_A year later, when the lecture series ended, Professor Shen learned that I was planning to work directly after undergraduate graduation and wrote me a recommendation letter._这封极具分量的推荐信，为我后来毕业季找工作也起到了非常重要的作用。
 
 大学毕业步入社会参加工作后，我又很幸运的遇到很多信息产业和系统软件领域的领军人物或者顶级高手，并很荣幸和其中几位多年共事密切合作。
-After graduating and entering society to work, I was again fortunate to meet many leaders or top experts in the information industry and system software field, and was honored to work closely with several of them for many years.
+_After graduating and entering society to work, I was again fortunate to meet many leaders or top experts in the information industry and system software field, and was honored to work closely with several of them for many years._
 
-几乎无一例外，这些真正的高手都是非常专注、充满好奇心和热情的人，既谦虚又有领导力，能够高效的开展团队合作，做出改变世界的事情。应该是常年被这些优秀的人影响，耳濡目染，潜移默化，见贤思齐，慢慢的也形成了这种性格。
-Almost without exception, these true experts are very focused people full of curiosity and enthusiasm, both humble and with leadership, able to efficiently carry out team cooperation and do things that change the world. It should be that after years of being influenced by these excellent people, through observation and潜移默化, seeing worthy people and thinking to be like them, I gradually developed this kind of personality.
+几乎无一例外，这些真正的高手都是非常专注、充满好奇心和热情的人，既谦虚又有领导力，能够高效的开展团队合作，做出改变世界的事情。
+_Almost without exception, these true experts are very focused people full of curiosity and enthusiasm, both humble and with leadership, able to efficiently carry out team cooperation and do things that change the world._应该是常年被这些优秀的人影响，耳濡目染，潜移默化，见贤思齐，慢慢的也形成了这种性格。
 
 总之就是珍惜当下，专注当下，及时开心，不要虚度生命。
-In short, cherish the present, focus on the present, be happy in time, don't waste your life.
+_In short, cherish the present, focus on the present, be happy in time, don't waste your life._
 
 CSDN：您还记得自己刚开始向 Linux 内核贡献代码时的情景吗？您提交的第一个 Patch 是关于什么的，当时的心情是怎样的？
-CSDN: Do you still remember the scene when you first started contributing code to the Linux kernel? What was your first patch about, and what was your mood at that time?
+_CSDN: Do you still remember the scene when you first started contributing code to the Linux kernel? What was your first patch about, and what was your mood at that time?_
 
 李勇：我的第一个 patch 可能是对 usb 子系统或者 openIPMI 文档中的一个很小的修改，当时 patch 被接受后，还是蛮开心的，觉得自己比昨天又进步了一些。
-Li Yong: My first patch was probably a very small modification to the USB subsystem or openIPMI documentation. When the patch was accepted, I was quite happy, feeling that I had made some progress compared to yesterday.
+_Li Yong: My first patch was probably a very small modification to the USB subsystem or openIPMI documentation. When the patch was accepted, I was quite happy, feeling that I had made some progress compared to yesterday._
 
-CSDN：您参与了 openIPMI、Ext4、OCFS2、MD RAID、Bcache 等多个重量级内核项目。在这些宝贵的经历中，哪一个项目让您印象最深？或者说，哪一次的开发经历对您个人的技术成长和对内核的理解产生了最深远的影响？
-CSDN: You participated in multiple heavyweight kernel projects such as openIPMI, Ext4, OCFS2, MD RAID, and Bcache. Among these valuable experiences, which project impressed you the most? Or, which development experience had the most profound impact on your personal technical growth and understanding of the kernel?
+CSDN：您参与了 openIPMI、Ext4、OCFS2、MD RAID、Bcache 等多个重量级内核项目。
+_CSDN: You participated in multiple heavyweight kernel projects such as openIPMI, Ext4, OCFS2, MD RAID, and Bcache._在这些宝贵的经历中，哪一个项目让您印象最深？或者说，哪一次的开发经历对您个人的技术成长和对内核的理解产生了最深远的影响？
 
-李勇：每一个项目都有独特的经历和收获。譬如在 openIPMI 项目中，我学会了 Linux 内核模块编程的基础，掌握了为 SUSE Linux 编写 Yast 模块的基本知识，了解了如何通过 editline 库来编写交互式 shell 的细节。
-Li Yong: Every project has unique experiences and gains. For example, in the openIPMI project, I learned the basics of Linux kernel module programming, mastered the basic knowledge of writing Yast modules for SUSE Linux, and understood the details of how to write interactive shells through the editline library.
+李勇：每一个项目都有独特的经历和收获。
+_Li Yong: Every project has unique experiences and gains._譬如在 openIPMI 项目中，我学会了 Linux 内核模块编程的基础，掌握了为 SUSE Linux 编写 Yast 模块的基本知识，了解了如何通过 editline 库来编写交互式 shell 的细节。
 
-每参加一个新的项目，都会接触和学习到新的知识和技能。就像我很敬重的内核开发高手 Herbert Xu 曾经说过的，要多看代码，多写代码。参与这些不同的项目，确实大大丰富了我对 Linux 内核代码思想的认知，加深了我对 Linux 内核代码开发的理解。这种成长更像是日积月累的沉淀，随着时间的进展，年龄的增长，自然而然发生的事情，每一天都很平凡，每一天也都很重要。
-Every time I participate in a new project, I encounter and learn new knowledge and skills. Just like Herbert Xu, the kernel development expert I greatly respect, once said, you should read more code, write more code. Participating in these different projects has indeed greatly enriched my understanding of Linux kernel code ideas and deepened my understanding of Linux kernel code development. This kind of growth is more like an accumulation of precipitation over time. As time passes and age increases, it happens naturally. Every day is very ordinary, but every day is also very important.
+每参加一个新的项目，都会接触和学习到新的知识和技能。
+_Every time I participate in a new project, I encounter and learn new knowledge and skills._就像我很敬重的内核开发高手 Herbert Xu 曾经说过的，要多看代码，多写代码。参与这些不同的项目，确实大大丰富了我对 Linux 内核代码思想的认知，加深了我对 Linux 内核代码开发的理解。这种成长更像是日积月累的沉淀，随着时间的进展，年龄的增长，自然而然发生的事情，每一天都很平凡，每一天也都很重要。
 
 ---
 
 ## "这件事很酷，做好以后可以吹牛"
-## "This is Cool, We Can Brag About It After Doing It Well"
 
-CSDN：当年您从 SUSE 加入淘宝，是从一个成熟的外企进入一家高速发展的互联网公司。能否回忆一下，是什么吸引您做出了这个重要的职业转型？
-CSDN: Back then, you joined Taobao from SUSE, transitioning from a mature foreign company to a rapidly developing internet company. Can you recall what attracted you to make this important career change?
+CSDN：当年您从 SUSE 加入淘宝，是从一个成熟的外企进入一家高速发展的互联网公司。
+_CSDN: Back then, you joined Taobao from SUSE, transitioning from a mature foreign company to a rapidly developing internet company._能否回忆一下，是什么吸引您做出了这个重要的职业转型？
 
 李勇：我自己本身也不是顶级名校毕业，而 SUSE 作为开源软件界一个伟大的公司，背后也是很多平凡优秀的工程师长期努力认真工作的结果，所以我本人没有外企情节，也没有大公司情节。
-Li Yong: I'm not a graduate from a top-tier university myself. And SUSE, as a great company in the open source software world, is also the result of many ordinary but excellent engineers working hard and conscientiously for a long time. So I don't have any foreign company complex or big company complex.
+_Li Yong: I'm not a graduate from a top-tier university myself. And SUSE, as a great company in the open source software world, is also the result of many ordinary but excellent engineers working hard and conscientiously for a long time. So I don't have any foreign company complex or big company complex._
 
-当时因为大神苏哲引荐，遇见了内核成名已久的顶级高手章文嵩，他当时组建了淘宝核心系统部，开辟了淘宝新的开源时代，正在考虑组建淘宝内核组。而这是我所知道的第一次国内的民营企业愿意投资做 Linux 内核开发，章文嵩推动了一件在行业内极具历史意义的事情，而我很想参与其中。于是几乎没有犹豫，我就决定投奔章文嵩，来组建淘宝内核组。当时完全没有预想到淘宝和阿里后来的高速发展，只是觉得这件事情很酷，如果真做出成绩了以后可以吹牛。这只是更换了一个雇主，做的事情还是和 Linux 内核开发相关，虽然后面的几年转了技术管理路线，但我并不觉得是重大的职业转型，做的还是老本行。
-At that time, recommended by the legend Su Zhe, I met Zhang Wensong, a top expert who had been famous in the kernel community for a long time. He was building the Taobao Core System Department, opening a new open source era for Taobao, and was considering building the Taobao Kernel Team. And this was the first time, to my knowledge, that a domestic private enterprise was willing to invest in Linux kernel development. Zhang Wensong was promoting something of great historical significance in the industry, and I really wanted to participate. So without much hesitation, I decided to join Zhang Wensong to build the Taobao Kernel Team. At that time, I had no foresight into Taobao and Alibaba's later rapid development. I just thought this was really cool, and if we really achieved something, we could brag about it later. This was just changing employers. The work was still related to Linux kernel development. Although I switched to technical management in the following years, I don't consider this a major career change - I was still doing my old profession.
+当时因为大神苏哲引荐，遇见了内核成名已久的顶级高手章文嵩，他当时组建了淘宝核心系统部，开辟了淘宝新的开源时代，正在考虑组建淘宝内核组。
+_At that time, recommended by the legend Su Zhe, I met Zhang Wensong, a top expert who had been famous in the kernel community for a long time. He was building the Taobao Core System Department, opening a new open source era for Taobao, and was considering building the Taobao Kernel Team._而这是我所知道的第一次国内的民营企业愿意投资做 Linux 内核开发，章文嵩推动了一件在行业内极具历史意义的事情，而我很想参与其中。于是几乎没有犹豫，我就决定投奔章文嵩，来组建淘宝内核组。当时完全没有预想到淘宝和阿里后来的高速发展，只是觉得这件事情很酷，如果真做出成绩了以后可以吹牛。这只是更换了一个雇主，做的事情还是和 Linux 内核开发相关，虽然后面的几年转了技术管理路线，但我并不觉得是重大的职业转型，做的还是老本行。
 
-CSDN：作为淘宝内核组的"001 号员工"，可以和我们分享一下那段从零到一的拓荒故事吗？当时您面临的最大挑战是什么？是技术选型、团队组建，还是与业务方的磨合？
-CSDN: As the "Employee #001" of the Taobao Kernel Team, can you share with us that pioneering story from zero to one? What was the biggest challenge you faced at that time? Was it technology selection, team building, or coordination with business stakeholders?
+CSDN：作为淘宝内核组的"001 号员工"，可以和我们分享一下那段从零到一的拓荒故事吗？
+_CSDN: As the "Employee #001" of the Taobao Kernel Team, can you share with us that pioneering story from zero to one?_当时您面临的最大挑战是什么？是技术选型、团队组建，还是与业务方的磨合？
 
-李勇：最大的挑战是公司内部同事们的信任，以及团队的组建。2010 年那会儿，外企在中国备受追捧的年代，最开始公司内的同事是不相信纯中国人自己的团队可以有能力独立维护 Linux 内核，而我们在校园招聘时优秀的应届生首选还是要去知名的跨国公司的工程团队。
-Li Yong: The biggest challenge was gaining trust from colleagues within the company and building the team. Back in 2010, during the era when foreign companies were highly sought after in China, the initial attitude of colleagues in the company was that they didn't believe a purely Chinese team could have the ability to independently maintain the Linux kernel. And when we did campus recruitment, the preferred choice for excellent fresh graduates was still to join engineering teams at well-known multinational companies.
+李勇：最大的挑战是公司内部同事们的信任，以及团队的组建。
+_Li Yong: The biggest challenge was gaining trust from colleagues within the company and building the team._2010 年那会儿，外企在中国备受追捧的年代，最开始公司内的同事是不相信纯中国人自己的团队可以有能力独立维护 Linux 内核，而我们在校园招聘时优秀的应届生首选还是要去知名的跨国公司的工程团队。
 
-我自己很清楚，事情都是做出来的，只要有投资，有合适的人，持续的努力，一群平凡的人就可以做出不平凡的事情。幸亏当时有部门领导章文嵩的全力支持，还有合作部门主管们的鼓励和期望，事情还是一点一点做起来了。
-I was very clear that things are accomplished through action. As long as there is investment, the right people, and persistent effort, a group of ordinary people can accomplish extraordinary things. Fortunately, there was full support from department leader Zhang Wensong, as well as encouragement and expectations from主管们 of cooperating departments. Things gradually started to take shape.
+我自己很清楚，事情都是做出来的，只要有投资，有合适的人，持续的努力，一群平凡的人就可以做出不平凡的事情。
+_I was very clear that things are accomplished through action. As long as there is investment, the right people, and persistent effort, a group of ordinary people can accomplish extraordinary things._幸亏当时有部门领导章文嵩的全力支持，还有合作部门主管们的鼓励和期望，事情还是一点一点做起来了。
 
-我先去 Oracle 找了之前一起合作开发 OCFS2 的工程师马涛，他是我在开源界最信任的工程师之一；然后又结识了当时在英特尔的朱延海，具有独立的批判性思考能力的优秀工程师，很快就形成了团队的雏形开展工作了。后来，我们在校招中又陆陆续续邀请来了刘源，沙正菊，刘铮等青年才俊，逐渐的也赢得了越来越多的业务和合作团队的信任。前后差不多经过两年左右，初步将内核开发维护融入了淘宝工程开发的流程之中，获得了工程团队的接受和认可，开始步入正轨。后来我离开淘宝加入了支付宝，内核组的工作由马涛接手并发扬光大了。
-First, I went to Oracle to find Engineer Ma Tao, whom I had previously worked with to develop OCFS2. He is one of the engineers I trust most in the open source community; then I met Zhu Yanhai, who was at Intel at the time - an excellent engineer with independent critical thinking ability. The team's outline quickly formed and we started working. Later, during campus recruitment, we successively invited young talents like Liu Yuan, Sha Zhengju, and Liu Zheng, gradually winning more and more trust from business and cooperating teams. After about two years, we initially integrated kernel development and maintenance into Taobao's engineering development process, gaining acceptance and recognition from the engineering team and getting on the right track. Later, when I left Taobao to join Alipay, the kernel team work was taken over and carried forward by Ma Tao.
+我先去 Oracle 找了之前一起合作开发 OCFS2 的工程师马涛，他是我在开源界最信任的工程师之一；然后又结识了当时在英特尔的朱延海，具有独立的批判性思考能力的优秀工程师，很快就形成了团队的雏形开展工作了。
+_First, I went to Oracle to find Engineer Ma Tao, whom I had previously worked with to develop OCFS2. He is one of the engineers I trust most in the open source community; then I met Zhu Yanhai, who was at Intel at the time - an excellent engineer with independent critical thinking ability. The team's outline quickly formed and we started working._后来，我们在校招中又陆陆续续邀请来了刘源，沙正菊，刘铮等青年才俊，逐渐的也赢得了越来越多的业务和合作团队的信任。前后差不多经过两年左右，初步将内核开发维护融入了淘宝工程开发的流程之中，获得了工程团队的接受和认可，开始步入正轨。后来我离开淘宝加入了支付宝，内核组的工作由马涛接手并发扬光大了。
 
 马涛是国内非常稀有的工程能力和组织能力等综合素质非常全面的优秀工程师，在他的带领下当年的淘宝内核组已经发展蜕变成为 了现在阿里云的操作系统团队，做出了非常多在国际上也非常优秀的工作成果。
-Ma Tao is a very rare excellent engineer in China with comprehensive qualities including engineering ability and organizational ability. Under his leadership, the Taobao Kernel Team has developed and transformed into what is now Alibaba Cloud's Operating System Team, producing many internationally excellent work results.
+_Ma Tao is a very rare excellent engineer in China with comprehensive qualities including engineering ability and organizational ability. Under his leadership, the Taobao Kernel Team has developed and transformed into what is now Alibaba Cloud's Operating System Team, producing many internationally excellent work results._
 
-现在回想起来，组建淘宝内核组基本上没有遇到过不去的坎和无法克服的挑战。一切都是时也运也，当时淘宝虽然还在亏损之中，但是业务发展非常快，技术基础架构对 Linux 内核维护和开发的需求时真实而迫切的，公司领导层也有意愿和实力来投资技术团队，并且给予了长期的稳定的坚决支持。
-Looking back now, building the Taobao Kernel Team basically didn't encounter any insurmountable hurdles or insurmountable challenges. It was all about timing and luck. Although Taobao was still losing money at the time, business development was very fast. The demand for Linux kernel maintenance and development from technical infrastructure was real and urgent. Company leadership also had the willingness and capability to invest in technical teams and gave long-term stable and firm support.
+现在回想起来，组建淘宝内核组基本上没有遇到过不去的坎和无法克服的挑战。
+_Looking back now, building the Taobao Kernel Team basically didn't encounter any insurmountable hurdles or insurmountable challenges._一切都是时也运也，当时淘宝虽然还在亏损之中，但是业务发展非常快，技术基础架构对 Linux 内核维护和开发的需求时真实而迫切的，公司领导层也有意愿和实力来投资技术团队，并且给予了长期的稳定的坚决支持。
 
-正所谓天时地利人和，只要努力，所有的挑战实际上都是机遇，换做是谁都能够做成功。只是我很幸运，碰巧由苏哲引荐，章文嵩邀请，能够参与其中，经历了一段充满激情的时光，拥有了一段想起来就很开心的回忆。
-As the saying goes, it's about 天时地利人和 (right timing, right place, right people). As long as you work hard, all challenges are actually opportunities. Anyone could have succeeded given the same conditions. I was just lucky - coincidentally recommended by Su Zhe, invited by Zhang Wensong, able to participate, experiencing a period full of passion, having a memory that makes me happy whenever I think about it.
+正所谓天时地利人和，只要努力，所有的挑战实际上都是机遇，换做是谁都能够做成功。
+_As the saying goes, it's about 天时地利人和 (right timing, right place, right people). As long as you work hard, all challenges are actually opportunities. Anyone could have succeeded given the same conditions._只是我很幸运，碰巧由苏哲引荐，章文嵩邀请，能够参与其中，经历了一段充满激情的时光，拥有了一段想起来就很开心的回忆。
 
-CSDN：在您的职业生涯中，既有深度参与 Linux 上游社区经历，也有直接支撑海量电商业务的一线实战。这两种经历又分别给您带来了哪些成长与思考？
-CSDN: In your career, you have both experiences of deep participation in the Linux upstream community and front-line practice directly supporting massive e-commerce business. What growth and reflections have these two types of experiences brought you respectively?
+CSDN：在您的职业生涯中，既有深度参与 Linux 上游社区经历，也有直接支撑海量电商业务的一线实战。
+_CSDN: In your career, you have both experiences of deep participation in the Linux upstream community and front-line practice directly supporting massive e-commerce business._这两种经历又分别给您带来了哪些成长与思考？
 
 李勇：在 Linux 内核社区做开发者，更多的是聚焦具体的技术问题，对于 Linux 是如何被互联网公司使用，在实际环境中如何运行产生实际价值，我是没有亲身感受的。
-Li Yong: As a developer in the Linux kernel community, you focus more on specific technical issues. I didn't have personal experience with how Linux is used by internet companies and how it generates practical value in actual environments.
+_Li Yong: As a developer in the Linux kernel community, you focus more on specific technical issues. I didn't have personal experience with how Linux is used by internet companies and how it generates practical value in actual environments._
 
-有机会加入阿里，看到产业界很多最先进的技术和理念如何在电商和云计算的工作负载中落地发挥实际价值，经历了想法-方案-技术产品-上线维护-产生价值的全链路过程，大大拓展了我的眼界和认知。这真是非常难得，又大大超出自己预期的宝贵经历。
-Having the opportunity to join Alibaba and see how many of the most advanced technologies and concepts in the industry are implemented to generate practical value in e-commerce and cloud computing workloads, experiencing the entire chain of idea -> solution -> technical product -> online maintenance -> generating value, greatly expanded my horizons and cognition. This is really very rare, and a valuable experience that far exceeded my own expectations.
+有机会加入阿里，看到产业界很多最先进的技术和理念如何在电商和云计算的工作负载中落地发挥实际价值，经历了想法-方案-技术产品-上线维护-产生价值的全链路过程，大大拓展了我的眼界和认知。
+_Having the opportunity to join Alibaba and see how many of the most advanced technologies and concepts in the industry are implemented to generate practical value in e-commerce and cloud computing workloads, experiencing the entire chain of idea -> solution -> technical product -> online maintenance -> generating value, greatly expanded my horizons and cognition._这真是非常难得，又大大超出自己预期的宝贵经历。
 
-CSDN：2015 年，您选择离开阿里，重新回到专注 Linux 内核开发的一线岗位；今年2 月，又加入飞牛，成为工程团队首位专职内核工程师——时隔九年多再次进入创业状态。这两次看似"逆行"的选择，背后是否有共通的驱动力？是什么让您始终愿意在技术深水区扎根，并最终选择与飞牛这样一家快速成长的国产私有云团队同行？
-CSDN: In 2015, you chose to leave Alibaba and return to a front-line position focusing on Linux kernel development; in February of this year, you joined Feiniu, becoming the first dedicated kernel engineer on the engineering team - returning to entrepreneurial status after more than nine years. Do these two seemingly "against the trend" choices share a common driving force? What makes you always willing to root yourself in the "technical deep water" area, and finally choose to go with Feiniu, such a rapidly growing domestic private cloud team?
+CSDN：2015 年，您选择离开阿里，重新回到专注 Linux 内核开发的一线岗位；今年2 月，又加入飞牛，成为工程团队首位专职内核工程师——时隔九年多再次进入创业状态。
+_CSDN: In 2015, you chose to leave Alibaba and return to a front-line position focusing on Linux kernel development; in February of this year, you joined Feiniu, becoming the first dedicated kernel engineer on the engineering team - returning to entrepreneurial status after more than nine years._这两次看似"逆行"的选择，背后是否有共通的驱动力？是什么让您始终愿意在技术深水区扎根，并最终选择与飞牛这样一家快速成长的国产私有云团队同行？
 
-李勇：共通的驱动力，就是我对系统软件的初心和好奇心。从中学玩电脑游戏开始，就有一个问题在我脑海里：程序是怎么运行起来的？现在我对这个问题的答案有了一些初步了解，而这个问题也逐渐换变为：程序如何更好的运行？寻找答案的过程，也是收获开心的过程。
-Li Yong: The common driving force is my original intention and curiosity for system software. Since playing computer games in middle school, there has been a question in my mind: How do programs run? Now I have some preliminary understanding of the answer to this question, and this question has gradually changed to: How do programs run better? The process of seeking answers is also a process of gaining happiness.
+李勇：共通的驱动力，就是我对系统软件的初心和好奇心。
+_Li Yong: The common driving force is my original intention and curiosity for system software._从中学玩电脑游戏开始，就有一个问题在我脑海里：程序是怎么运行起来的？现在我对这个问题的答案有了一些初步了解，而这个问题也逐渐换变为：程序如何更好的运行？寻找答案的过程，也是收获开心的过程。
 
-记得我大学毕业季找工作时，在联想研究院面试环节，时任服务器系统研究室主任的杜晓黎博士问我："抛开工作待遇这些的不谈，如果我们录取你，你最想做的工作是什么？"我非常坚定的回答："我想做 Liyonix。" 当然我加入联想研究院后发现一个人从零开始开发一个商业化操作系统时不太可能的事情，但这份初心让我一直持续在参与 Linux 内核开发。
-I remember during my graduation job search, in the interview session at Lenovo Research Institute, Dr. Du Xiaoli, then Director of the Server System Research Office, asked me: "Setting aside work treatment and such, if we hire you, what work would you most like to do?" I answered very firmly: "I want to do Liyonix." Of course, after joining Lenovo Research Institute, I found that it's almost impossible for one person to develop a commercial operating system from scratch, but this original intention has kept me continuously participating in Linux kernel development.
+记得我大学毕业季找工作时，在联想研究院面试环节，时任服务器系统研究室主任的杜晓黎博士问我："抛开工作待遇这些的不谈，如果我们录取你，你最想做的工作是什么？"
+_I remember during my graduation job search, in the interview session at Lenovo Research Institute, Dr. Du Xiaoli, then Director of the Server System Research Office, asked me: "Setting aside work treatment and such, if we hire you, what work would you most like to do?"_我非常坚定的回答："我想做 Liyonix。" 当然我加入联想研究院后发现一个人从零开始开发一个商业化操作系统时不太可能的事情，但这份初心让我一直持续在参与 Linux 内核开发。
 
 几年后有一次我在北京遇到了操作系统领域的著名学者 Frans Kaashoek 教授，聊到操作系统开发研究的话题时，他也鼓励我这个行业小菜鸟"好奇心是最好的驱动力"。现在看来，好奇心和热爱，是我一直以来持续终身学习和做选择的原动力。
-Several years later, I met Professor Frans Kaashoek, a famous scholar in the operating system field, in Beijing. When talking about operating system development research topics, he also encouraged me, this industry little beginner, that "curiosity is the best driving force." Looking at it now, curiosity and passion have been my driving force for lifelong learning and decision-making.
+_Curiosity and passion have been my driving force for lifelong learning and decision-making._
 
-当年离开阿里，完全是因为越来越多的参与到团队管理工作中，距离做具体技术开发工作越来越远，为了追求初心，我选择了离开。说句玩笑话，如果当时真的有独立开发贡献者的岗位，我可能就不会辞职了。再次回到 SUSE Labs 那就是放飞自我了，在内核里参与了 md raid，device mapper，bcache，nvdimm，block layer 等众多子系统和模块的开发维护工作，还成为了 bcache 子系统的上游维护者，用"老鼠掉进米缸里"来形容这些年的心情真是相当的确切。
-When I left Alibaba back then, it was completely because I was increasingly participating in team management work, getting further and further from doing specific technical development work. In pursuit of my original intention, I chose to leave. Jokingly speaking, if there really had been an independent developer contributor position at the time, I probably wouldn't have resigned. Returning to SUSE Labs was like letting myself go - participating in development and maintenance of many subsystems and modules in the kernel such as md raid, device mapper, bcache, nvdimm, block layer, and also becoming an upstream maintainer for the bcache subsystem. Using "a rat falling into a rice jar" to describe my mood during these years is really quite appropriate.
+当年离开阿里，完全是因为越来越多的参与到团队管理工作中，距离做具体技术开发工作越来越远，为了追求初心，我选择了离开。
+_When I left Alibaba back then, it was completely because I was increasingly participating in team management work, getting further and further from doing specific technical development work. In pursuit of my original intention, I chose to leave._说句玩笑话，如果当时真的有独立开发贡献者的岗位，我可能就不会辞职了。再次回到 SUSE Labs 那就是放飞自我了，在内核里参与了 md raid，device mapper，bcache，nvdimm，block layer 等众多子系统和模块的开发维护工作，还成为了 bcache 子系统的上游维护者，用"老鼠掉进米缸里"来形容这些年的心情真是相当的确切。
 
-而加入飞牛 NAS 也是机缘巧合中追随初心的决定。飞牛 NAS 的 CEO 朱挺在 2024 年 CLSF 会议（后面会提到这个会议）被我们邀请为"来自业界的朋友"，他在会上介绍了飞牛 NAS 这个正在公测阶段的操作系统。这是我第一次听说飞牛 NAS，会后我就自己用家里的老机器安装了一台用了起来。大概用了一个多星期，我被飞牛 NAS 的易用性大为震撼。我有一种强烈的感觉，飞牛 NAS 将会大大的降低 NAS 存储设备被用户接受的门槛，很可能会成为像微信和抖音那样的下一个现象级爆款产品。如果能够参与其中，帮助解决飞牛 NAS 在 Linux 内核层面的技术问题，为数量级的扩展网络存储方案在家庭和微小企业用户做一些自己的贡献，进一步大大拓宽 Linux 操作系统在消费级市场的落地，这将是非常酷的事情。接着我就联系了朱挺，实地拜访了飞牛 NAS 广州办公室，与公司创始人和技术核心骨干见了面。在一番广泛坦诚和深入的交流之后，我认为飞牛 NAS 的商业模式、发展理念和我的认知非常贴合，而团队骨干的技术实力令我钦佩，公司文化和氛围积极健康，难怪可以开发出短时间内就赢得广大用户口碑认可的一流软件产品。接下来就顺理成章了，大家一拍即合，我在来年的二月份成为了飞牛 NAS 工程师团队的一员。
-Joining Feiniu NAS was also a decision to follow my original intention through serendipity. Feiniu NAS's CEO Zhu Ting was invited by us as "a friend from the industry" at the 2024 CLSF conference (which will be mentioned later). At the conference, he introduced Feiniu NAS, an operating system in public beta. This was my first time hearing about Feiniu NAS. After the conference, I installed one on an old machine at home and started using it. After about a week or so, I was greatly impressed by the usability of Feiniu NAS. I had a strong feeling that Feiniu NAS would greatly lower the threshold for NAS storage devices to be accepted by users, and might become the next phenomenon-level hit product like WeChat and Douyin. If I could participate, help solve technical issues for Feiniu NAS at the Linux kernel level, make my own contributions to scale network storage solutions for home and small micro enterprise users, and further greatly expand Linux operating system in the consumer market, that would be really cool. So I contacted Zhu Ting, visited the Feiniu NAS Guangzhou office in person, and met with company founders and technical core team members. After a broad, candid, and in-depth exchange, I felt that Feiniu NAS's business model and development philosophy fit very well with my cognition, while the technical strength of the core team impressed me, and the company culture and atmosphere were positive and healthy. No wonder they could develop first-rate software products that quickly won widespread user recognition. The next step was natural - everyone hit it off, and I became a member of the Feiniu NAS engineering team in February of the following year.
+而加入飞牛 NAS 也是机缘巧合中追随初心的决定。
+_Joining Feiniu NAS was also a decision to follow my original intention through serendipity._飞牛 NAS 的 CEO 朱挺在 2024 年 CLSF 会议（后面会提到这个会议）被我们邀请为"来自业界的朋友"，他在会上介绍了飞牛 NAS 这个正在公测阶段的操作系统。这是我第一次听说飞牛 NAS，会后我就自己用家里的老机器安装了一台用了起来。大概用了一个多星期，我被飞牛 NAS 的易用性大为震撼。我有一种强烈的感觉，飞牛 NAS 将会大大的降低 NAS 存储设备被用户接受的门槛，很可能会成为像微信和抖音那样的下一个现象级爆款产品。如果能够参与其中，帮助解决飞牛 NAS 在 Linux 内核层面的技术问题，为数量级的扩展网络存储方案在家庭和微小企业用户做一些自己的贡献，进一步大大拓宽 Linux 操作系统在消费级市场的落地，这将是非常酷的事情。接着我就联系了朱挺，实地拜访了飞牛 NAS 广州办公室，与公司创始人和技术核心骨干见了面。在一番广泛坦诚和深入的交流之后，我认为飞牛 NAS 的商业模式、发展理念和我的认知非常贴合，而团队骨干的技术实力令我钦佩，公司文化和氛围积极健康，难怪可以开发出短时间内就赢得广大用户口碑认可的一流软件产品。接下来就顺理成章了，大家一拍即合，我在来年的二月份成为了飞牛 NAS 工程师团队的一员。
 
-从对接企业级场景到直接面对最终用户的软件产品开发，这又是一个全新的世界，完全不同的用户群体，差异巨大的产品设计理念。但追求卓越，追求改变世界，用技术创新构造具有差异性的优秀产品，这些原则性的思维模式没有变化。对全新的产品场景和用户世界充满好奇心，做很酷的事情，让程序运行的更好，这初心推动我决定加入飞牛 NAS。这不是简单的决定，仍然是自然而然的过程，当然得承认缘分，在合适的时间遇到了合适的人们，一起做正确和有意思的事情。
-Transitioning from enterprise-level scenarios to directly facing end-user software product development is yet another completely new world - completely different user groups, product design concepts with huge differences. But pursuing excellence, pursuing changing the world, using technological innovation to construct excellent products with differentiation - these principled thinking patterns haven't changed. Full of curiosity about new product scenarios and user worlds, doing cool things, making programs run better - this original intention pushed me to decide to join Feiniu NAS. This wasn't a simple decision, still a natural process. Of course, I have to acknowledge fate - meeting the right people at the right time, doing the right and interesting things together.
+从对接企业级场景到直接面对最终用户的软件产品开发，这又是一个全新的世界，完全不同的用户群体，差异巨大的产品设计理念。
+_Transitioning from enterprise-level scenarios to directly facing end-user software product development is yet another completely new world - completely different user groups, product design concepts with huge differences._但追求卓越，追求改变世界，用技术创新构造具有差异性的优秀产品，这些原则性的思维模式没有变化。对全新的产品场景和用户世界充满好奇心，做很酷的事情，让程序运行的更好，这初心推动我决定加入飞牛 NAS。这不是简单的决定，仍然是自然而然的过程，当然得承认缘分，在合适的时间遇到了合适的人们，一起做正确和有意思的事情。
 
-在我加入飞牛之前，团队里也有技术实力深厚的工程师做了很多创新的 Linux 内核开发工作。但专职做 Linux 内核开发维护的岗位，应该是从我加入后才开始的。还不到一年的时间内，飞牛的专职内核开发团队已从单人扩展到多人，其中过半是上游子系统维护者，能和这些比我还优秀的工程师一起共事，又是一件非常开心的事情。
-Before I joined Feiniu, there were engineers with strong technical capabilities on the team who had done many innovative Linux kernel development work. But dedicated positions for Linux kernel development and maintenance should have started after I joined. In less than a year, Feiniu's dedicated kernel development team has expanded from one person to multiple people, more than half of whom are upstream subsystem maintainers. Being able to work with these engineers who are even better than me is another very happy thing.
+在我加入飞牛之前，团队里也有技术实力深厚的工程师做了很多创新的 Linux 内核开发工作。
+_Before I joined Feiniu, there were engineers with strong technical capabilities on the team who had done many innovative Linux kernel development work._但专职做 Linux 内核开发维护的岗位，应该是从我加入后才开始的。还不到一年的时间内，飞牛的专职内核开发团队已从单人扩展到多人，其中过半是上游子系统维护者，能和这些比我还优秀的工程师一起共事，又是一件非常开心的事情。
 
 当然我们也欢迎更多对 Linux 开发有巨大热情的开发者，加入飞牛 NAS 的内核开发团队，我们一起来改变世界，体验真正的快乐。
-Of course, we also welcome more developers with great passion for Linux development to join Feiniu NAS's kernel development team. Let's change the world together and experience true happiness.
+_Of course, we also welcome more developers with great passion for Linux development to join Feiniu NAS's kernel development team. Let's change the world together and experience true happiness._
 
-最后一句话总结，让我能够持续在"技术深水区"长期钻研的动机，就是好奇心和爱好。而我心目中最宝贵的收获，就是开心，真正的开心。
-To summarize in one final sentence, the motivation that allows me to continuously research in the "technical deep water" area for a long time is curiosity and love. And the most precious gain in my heart is happiness, real happiness.
+最后一句话总结，让我能够持续在"技术深水区"长期钻研的动机，就是好奇心和爱好。
+_To summarize in one final sentence, the motivation that allows me to continuously research in the "technical deep water" area for a long time is curiosity and love._而我心目中最宝贵的收获，就是开心，真正的开心。
 
 ---
 
 ## "平常心去做，剩下的交给时间"
-## "Do It with a Normal Mind, Leave the Rest to Time"
 
-CSDN：您一直是 CLSF 等国内 Linux 社区的核心组织者。您是如何平衡公司的高强度工作与对开源社区的贡献的？您认为，像 CLSF 和 CLK 这样的社区活动，对中国的 Linux 生态和人才培养起到了怎样不可替代的作用？
-CSDN: You have always been a core organizer of domestic Linux communities like CLSF. How do you balance the high-intensity work of your company with contributions to open source community? What irreplaceable role do you think community activities like CLSF and CLK play in China's Linux ecosystem and talent cultivation?
+CSDN：您一直是 CLSF 等国内 Linux 社区的核心组织者。
+_CSDN: You have always been a core organizer of domestic Linux communities like CLSF._您是如何平衡公司的高强度工作与对开源社区的贡献的？您认为，像 CLSF 和 CLK 这样的社区活动，对中国的 Linux 生态和人才培养起到了怎样不可替代的作用？
 
-李勇：CLSF（China Linus System Forum）是个快闪形式的活动，以 2025 年为例，我们在 3 周前成立了 9 人组委会，成员分别是黄瀛、马涛、李泽帆、吴峰光、郭寒军、唐葛亮、雷明和我。我们会根据过去一年内核社区里活跃的开发者情况，来提名邀请参会人员，这里要感谢吴峰光写的脚本，自动挑选过滤候选人名单，大大提高效率。然后组委会对被邀请人进行投票选举，票数最多的若干位开发者我们联系邀请询问是否参加。
-Li Yong: CLSF (China Linus System Forum) is a flash mob style event. Taking 2025 as an example, we established a 9-person organizing committee 3 weeks ago, with members Huang Ying, Ma Tao, Li Zefan, Wu Fengguo, Han Han Jun, Tang Ge Liang, Lei Ming, and me. We will nominate and invite participants based on the active developers in the kernel community over the past year. Here I want to thank Wu Fengguo for the script he wrote that automatically filters candidate lists, greatly improving efficiency. Then the organizing committee votes on the invited people, and we contact and invite the developers with the most votes to ask if they want to participate.
+李勇：CLSF（China Linus System Forum）是个快闪形式的活动，以 2025 年为例，我们在 3 周前成立了 9 人组委会，成员分别是黄瀛、马涛、李泽帆、吴峰光、郭寒军、唐葛亮、雷明和我。
+_Li Yong: CLSF (China Linus System Forum) is a flash mob style event. Taking 2025 as an example, we established a 9-person organizing committee 3 weeks ago, with members Huang Ying, Ma Tao, Li Zefan, Wu Fengguo, Han Han Jun, Tang Ge Liang, Lei Ming, and me._我们会根据过去一年内核社区里活跃的开发者情况，来提名邀请参会人员，这里要感谢吴峰光写的脚本，自动挑选过滤候选人名单，大大提高效率。然后组委会对被邀请人进行投票选举，票数最多的若干位开发者我们联系邀请询问是否参加。
 
-从组成组委会到确定参会人员，大概就是 2 周左右很简单快速的过程。然后大家找一个场地，坐在一起就 Linux 系统中若干大家感兴趣的话题，展开两天的深入讨论。
-From forming the organizing committee to confirming participants, it's a very simple and quick process of about 2 weeks. Then everyone finds a venue, sits together, and conducts in-depth discussions on several topics everyone is interested in regarding Linux systems for two days.
+从组成组委会到确定参会人员，大概就是 2 周左右很简单快速的过程。
+_From forming the organizing committee to confirming participants, it's a very simple and quick process of about 2 weeks._然后大家找一个场地，坐在一起就 Linux 系统中若干大家感兴趣的话题，展开两天的深入讨论。
 
-讨论结束后，大家即刻解散，第二天该干嘛干嘛。从 2009 年第一届到现在，CLSF 逐渐成为了国内一线活跃开发者很支持的一个讨论活动，但实际上会议的组织过程非常简单，不会占用太多时间。
-After the discussion ends, everyone immediately disperses, and the next day everyone does what they need to do. From the first session in 2009 to now, CLSF has gradually become a discussion activity well-supported by domestic front-line active developers. However, the organization process of the meeting is actually very simple and doesn't take much time.
+讨论结束后，大家即刻解散，第二天该干嘛干嘛。
+_After the discussion ends, everyone immediately disperses, and the next day everyone does what they need to do._从 2009 年第一届到现在，CLSF 逐渐成为了国内一线活跃开发者很支持的一个讨论活动，但实际上会议的组织过程非常简单，不会占用太多时间。
 
 每年组织这个形式简单的会议，每个组委会成员大概花费的时间不超过 5 个小时，很多具体繁琐的工作，都是由会议赞助方落实的。
-Organizing this simple form of meeting every year, each organizing committee member probably spends no more than 5 hours. Many specific and tedious work is handled by the meeting sponsors.
+_Organizing this simple form of meeting every year, each organizing committee member probably spends no more than 5 hours. Many specific and tedious work is handled by the meeting sponsors._
 
-这个活动对于国内活跃开发者而言，确实是不可多得甚至唯一的用中文深入交流、激烈讨论的机会。但对于人才培养和生态发展，我不认为它是不可替代的，我们当年没有组织这个活动，在当年的时机下也会有其他人组织起来类似的活动，甚至可能做的更好。另外我也不太期望我们组织 CLSF 能够为国内的 Linux 生态培养新人，在我的理念中人才不是培养出来的。
-This activity for domestic active developers is indeed a rare or even the only opportunity for in-depth exchange and vigorous discussion in Chinese. But for talent cultivation and ecosystem development, I don't think it is irreplaceable. We didn't organize this activity back then, and under the timing of those years, other people would have organized similar activities, possibly even doing it better. Also, I don't have high expectations that organizing CLSF can cultivate new talents for the domestic Linux ecosystem. In my philosophy, talents are not cultivated.
+这个活动对于国内活跃开发者而言，确实是不可多得甚至唯一的用中文深入交流、激烈讨论的机会。
+_This activity for domestic active developers is indeed a rare or even the only opportunity for in-depth exchange and vigorous discussion in Chinese._但对于人才培养和生态发展，我不认为它是不可替代的，我们当年没有组织这个活动，在当年的时机下也会有其他人组织起来类似的活动，甚至可能做的更好。另外我也不太期望我们组织 CLSF 能够为国内的 Linux 生态培养新人，在我的理念中人才不是培养出来的。
 
-每个优秀开发者的成长都有自己独一无二的故事，大家的共性应该都是热情和好奇心，我们只是因为共同的爱好，大家碰巧遇到了一起。最多是志同道合者彼此鼓励共鸣，对于培养人才，我个人观点是作用十分有限。
-Every excellent developer's growth has its own unique story. The commonality should be passion and curiosity. We just happened to meet because of shared interests. At most, we encourage and resonate with like-minded people. For cultivating talents, my personal view is that the effect is very limited.
+每个优秀开发者的成长都有自己独一无二的故事，大家的共性应该都是热情和好奇心，我们只是因为共同的爱好，大家碰巧遇到了一起。
+_Every excellent developer's growth has its own unique story. The commonality should be passion and curiosity. We just happened to meet because of shared interests._最多是志同道合者彼此鼓励共鸣，对于培养人才，我个人观点是作用十分有限。
 
-CSDN：对很多年轻工程师而言，Linux 内核听起来高冷又遥远。回望您 20 多年的内核之旅，如果请您给一位想从事这方面工作的年轻人一些建议，您会说些什么？
-CSDN: For many young engineers, Linux kernel sounds cold and distant. Looking back at your more than 20-year kernel journey, if you were to give some advice to a young person wanting to engage in this field, what would you say?
+CSDN：对很多年轻工程师而言，Linux 内核听起来高冷又遥远。
+_CSDN: For many young engineers, Linux kernel sounds cold and distant._回望您 20 多年的内核之旅，如果请您给一位想从事这方面工作的年轻人一些建议，您会说些什么？
 
-李勇：从事 Linux 内核开发，作为一个开源软件开发者，更多的是一种生活方式。如果喜欢，就去做，作为生活中的一部分，每天看看代码，看看资料，看看相关的行业标准，和同行交流交流。
-Li Yong: Engaging in Linux kernel development, as an open source software developer, is more of a lifestyle. If you like it, just do it. As part of life, look at code every day, look at materials, look at relevant industry standards, and communicate with peers.
+李勇：从事 Linux 内核开发，作为一个开源软件开发者，更多的是一种生活方式。
+_Li Yong: Engaging in Linux kernel development, as an open source software developer, is more of a lifestyle._如果喜欢，就去做，作为生活中的一部分，每天看看代码，看看资料，看看相关的行业标准，和同行交流交流。
 
-不要着急，随着时间的流逝，自己的沉淀和成长，很多进步和得到，都是自然而然，水到渠成的事情。操作系统内核开发确实不是一件简单事儿，如果真的想从事 Linux 内核开发，那就做起来，每个人天赋不同，取得的成就不同，但如果真的喜欢，并且能得到快乐，没有必要和别人横向比较，只需要做到今天的自己比昨天的自己进步一些就很好。有得有失，选择了开发 Linux 内核的生活方式，就会失去不少其它的机会或者收获。自己做个决定，如果真的想从 Linux 内核开发中获取真正的开心和快乐，那就把它当作一种生活方式，平常心去做起来，剩下的都交给时间。
-Don't be in a hurry. As time passes, with your own accumulation and growth, many progress and gains come naturally and as a matter of course. Operating system kernel development is indeed not a simple matter. If you really want to engage in Linux kernel development, then just start doing it. Everyone has different talents and achieves different results. But if you really like it and can get happiness, there's no need to compare horizontally with others. Just making today's self better than yesterday's self is enough. You win some and lose some. Choosing the lifestyle of developing Linux kernel development means losing many other opportunities or gains. Make your own decision. If you really want to obtain true happiness and joy from Linux kernel development, then treat it as a lifestyle, do it with a normal mind, and leave the rest to time.
+不要着急，随着时间的流逝，自己的沉淀和成长，很多进步和得到，都是自然而然，水到渠成的事情。
+_Don't be in a hurry. As time passes, with your own accumulation and growth, many progress and gains come naturally and as a matter of course._操作系统内核开发确实不是一件简单事儿，如果真的想从事 Linux 内核开发，那就做起来，每个人天赋不同，取得的成就不同，但如果真的喜欢，并且能得到快乐，没有必要和别人横向比较，只需要做到今天的自己比昨天的自己进步一些就很好。有得有失，选择了开发 Linux 内核的生活方式，就会失去不少其它的机会或者收获。自己做个决定，如果真的想从 Linux 内核开发中获取真正的开心和快乐，那就把它当作一种生活方式，平常心去做起来，剩下的都交给时间。
 
-我现在对自己的评价仍然是系统软件开发领域的一只小菜鸟，有 20 多年开发经验的小菜鸟。但菜并不妨碍我喜欢，并不妨碍我钻研，菜就多练，终身学习。每个人的结果和收获各有不同，能够在过程中让自己开心，这就很好。
-My current self-evaluation is still that I'm a little beginner in the system software development field - a little beginner with more than 20 years of development experience. But being a beginner doesn't prevent me from liking it, doesn't prevent me from researching it. Being a beginner just means practicing more, lifelong learning. Everyone's results and gains are different. Being able to make yourself happy in the process is very good.
+我现在对自己的评价仍然是系统软件开发领域的一只小菜鸟，有 20 多年开发经验的小菜鸟。
+_My current self-evaluation is still that I'm a little beginner in the system software development field - a little beginner with more than 20 years of development experience._但菜并不妨碍我喜欢，并不妨碍我钻研，菜就多练，终身学习。每个人的结果和收获各有不同，能够在过程中让自己开心，这就很好。
 
-CSDN：如今，AI 大模型正在驱动硬件的革新，从 GPU 到 NPU，对底层系统提出了全新的要求。从一位内核维护者的视角看，AI 浪潮给 Linux 内核带来了哪些机遇与挑战？
-CSDN: Today, AI large models are driving hardware innovation, from GPU to NPU, putting forward brand new requirements for underlying systems. From the perspective of a kernel maintainer, what opportunities and challenges has the AI wave brought to the Linux kernel?
+CSDN：如今，AI 大模型正在驱动硬件的革新，从 GPU 到 NPU，对底层系统提出了全新的要求。
+_CSDN: Today, AI large models are driving hardware innovation, from GPU to NPU, putting forward brand new requirements for underlying systems._从一位内核维护者的视角看，AI 浪潮给 Linux 内核带来了哪些机遇与挑战？
 
-李勇：经过这两三年的观察，我们看到，目前 AI 大模型系统的开发演进，越来越多的变成了一个工程性的活动。这就将很多人工智能系统的性能、稳定性、扩展性、可运维性，转变成了经典的系统开发思路在新的场景下的实践。经典技术与新兴技术领域的结合，应该会有很多机会做出很棒的工作来。
-Li Yong: After two or three years of observation, we see that currently the development evolution of AI large model systems is increasingly becoming an engineering activity. This transforms many AI system performance, stability, scalability, and maintainability into the practice of classic system development ideas in new scenarios. The combination of classic technology and emerging technology fields should offer many opportunities to do great work.
+李勇：经过这两三年的观察，我们看到，目前 AI 大模型系统的开发演进，越来越多的变成了一个工程性的活动。
+_Li Yong: After two or three years of observation, we see that currently the development evolution of AI large model systems is increasingly becoming an engineering activity._这就将很多人工智能系统的性能、稳定性、扩展性、可运维性，转变成了经典的系统开发思路在新的场景下的实践。经典技术与新兴技术领域的结合，应该会有很多机会做出很棒的工作来。
 
 从目前 DeepSeek 等公司也在招聘资深 Linux 开发者的情况来看，业界应该逐步的对这个观点形成了一定的共识。
-From the current situation where companies like DeepSeek are also hiring senior Linux developers, the industry should have gradually formed some consensus on this viewpoint.
+_From the current situation where companies like DeepSeek are also hiring senior Linux developers, the industry should have gradually formed some consensus on this viewpoint._
 
-CSDN：您个人在日常开发中，会使用类似 Cursor 大模型编程工具吗？您如何看待它对开发者"手艺"的影响？是颠覆性的助手，还是可能导致开发者基础能力退化的"慢性毒药"？
-CSDN: Personally, in your daily development, do you use large model programming tools like Cursor? How do you view its impact on developer "craftsmanship"? Is it a disruptive assistant or a "slow poison" that could lead to degradation of developers' basic abilities?
+CSDN：您个人在日常开发中，会使用类似 Cursor 大模型编程工具吗？
+_CSDN: Personally, in your daily development, do you use large model programming tools like Cursor?_您如何看待它对开发者"手艺"的影响？是颠覆性的助手，还是可能导致开发者基础能力退化的"慢性毒药"？
 
-李勇：我是会使用到 Cursor，还有字节的 Trae，主要是在阅读代码时帮我解释一下某些简单函数的运行逻辑。实际工作中，这大大提高了我在学习一个全新内核子系统过程中的效率，确实很有用。
-Li Yong: I do use Cursor, as well as ByteDance's Trae, mainly to help explain the running logic of some simple functions when reading code. In actual work, this greatly improves my efficiency when learning a completely new kernel subsystem. It's really useful.
+李勇：我是会使用到 Cursor，还有字节的 Trae，主要是在阅读代码时帮我解释一下某些简单函数的运行逻辑。
+_Li Yong: I do use Cursor, as well as ByteDance's Trae, mainly to help explain the running logic of some simple functions when reading code._实际工作中，这大大提高了我在学习一个全新内核子系统过程中的效率，确实很有用。
 
 但是也要警惕这些工具出现幻觉，所以还需要具备一定的逻辑判断能力，不能完全相信这些编程工具的输出内容。
-However, one must also be vigilant about these tools producing hallucinations, so one still needs to have certain logical judgment ability and cannot completely trust the output content of these programming tools.
+_However, one must also be vigilant about these tools producing hallucinations, so one still needs to have certain logical judgment ability and cannot completely trust the output content of these programming tools._
 
 我本人不在意"手艺"退化的影响，毕竟大学毕业后我就已经不具备纸上写代码的能力了。
-I personally don't care about the impact of "craftsmanship" degradation. After all, since graduating from university, I haven't had the ability to write code on paper.
+_I personally don't care about the impact of "craftsmanship" degradation. After all, since graduating from university, I haven't had the ability to write code on paper._
 
-系统软件开发者，和普通的程序语言开发程序员的差别之一，是需要对整个系统有深刻的理解，然后除了实现功能外，还要兼顾考虑到硬件体系结构和软件架构相关的很多隐含的背景知识。可靠的辅助编程工具，可以将开发者从具体代码开发的繁琐细节中解放出来，更多的精力可以集中在代码思路、效率和更好的思路上，对 Linux 内核开发应该是会有积极的促进作用。但开发者个人要对最终的代码负责，要确保代码的品质，避免对 AI 工具的滥用。
-One of the differences between system software developers and ordinary programming language programmers is the need to have a deep understanding of the entire system. Then, besides implementing functionality, one also needs to consider many implicit background knowledge related to hardware architecture and software architecture. Reliable assisted programming tools can free developers from the tedious details of specific code development, allowing more energy to focus on code ideas, efficiency, and better thinking. This should have a positive promoting effect on Linux kernel development. However, individual developers must be responsible for the final code, ensure code quality, and avoid abuse of AI tools.
+系统软件开发者，和普通的程序语言开发程序员的差别之一，是需要对整个系统有深刻的理解，然后除了实现功能外，还要兼顾考虑到硬件体系结构和软件架构相关的很多隐含的背景知识。
+_One of the differences between system software developers and ordinary programming language programmers is the need to have a deep understanding of the entire system. Then, besides implementing functionality, one also needs to consider many implicit background knowledge related to hardware architecture and software architecture._可靠的辅助编程工具，可以将开发者从具体代码开发的繁琐细节中解放出来，更多的精力可以集中在代码思路、效率和更好的思路上，对 Linux 内核开发应该是会有积极的促进作用。但开发者个人要对最终的代码负责，要确保代码的品质，避免对 AI 工具的滥用。
 
 ---
 
 ## 推荐阅读：
-## Recommended Reading:
 
 - 11天狂写10万行代码！13年Rust老兵，与Claude联手从零造了一门新语言
-- 11 Days, 100,000 Lines of Code! 13-Year Rust Veteran, Partners with Claude to Create a New Language from Scratch
 
 - 全网380万人围观！连代码都不看，4个月"烧掉"30亿Token，不懂编程的他却做出了50+个产品……
-- 3.8 Million People Watch Online! Without Even Looking at Code, "Burns" 3 Billion Tokens in 4 Months, Non-Programmer Makes 50+ Products...
 
 - 开发网站被欠薪？Web开发者怒删客户官网，只留三行催款留言：先付钱才能访问网站！
-- Website Developer Underpaid? Web Developer Anger-Deletes Client's Official Website, Leaves Three-Line Payment Reminder: Pay First Before Access!
